@@ -60,8 +60,8 @@
 }
 
 ::selection {
-  color: var(--selection-color);
-  background: var(--selection-color-bg);
+  color: var(--color-black);
+  background: var(--color-bubblegum-pink-500);
   text-shadow: none;
 }
 
