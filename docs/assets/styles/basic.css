@@ -27,13 +27,10 @@
 }
 
 :root {
-  --color-petrol: #1b9aaa;
-  --color-yellow: #ffc43d;
-  --color-magenta: #ef476f;
   --color-white: #ffffff;
   --color-black: #000000;
 
-  --color-primary: var(--color-magenta);
+  --color-primary: var(--color-bubblegum-pink-500);
   --link-color: var(--color-primary);
   --selection-color: var(--color-white);
   --selection-color-bg: var(--color-primary);
