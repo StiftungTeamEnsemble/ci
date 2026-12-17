@@ -37,3 +37,27 @@ h6,
 .font-box--geist {
   font-weight: 700;
 }
+
+.illustration-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 1rem;
+}
+
+.illustration {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &:first-child {
+    grid-column: 1 / -1;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: 24rem;
+    object-fit: contain;
+  }
+}
